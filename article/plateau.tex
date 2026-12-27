@@ -1,0 +1,33 @@
+\subpage{The first jump in the sharp lower factor}\label{sec:next}
+
+The next result quantifies what happens just after the best order disappears. It also gives a way to rule out almost every order from a small variance ratio. We use \(R(Y)\) for the ratio in \eqref{eq:R} of a \emph{set} of formal risks, whether or not it is listed in decreasing order.
+
+\begin{theorem}[First two orders]\label{thm:next}
+Let \(d\ge3,\ c\ge1\). Put \(u=c+2\), \(T=\{u+2,\ldots,N\}\), allowing \(T=\varnothing\). Define
+\begin{align*}
+ Y_0&=T\cup\{2,u+1\}, &G_0^\circ&=\tfrac12+1/u-1/N,\\
+ Y_1&=T\cup\{2,u\}, &G_1^\circ&=G_0^\circ+\frac{2}{(u-1)u(u+1)} .
+\end{align*}
+Over all exit words with these counts, the two smallest values of \(R\) occur uniquely at \(Y_0\) and \(Y_1\), respectively, both ending in a death. Write
+\begin{equation}\label{eq:second}
+ K_d=R(Y_0),\qquad
+ K^{(2)}=\frac{2Nu/[(u-1)(u+1)]-1}{G_1^\circ}=R(Y_1).
+\end{equation}
+In particular, a ratio in Theorem~\ref{thm:factor} strictly below \(K^{(2)}\) forces the word \(\dd^{d-2}\cc^c\dd\dd\).
+
+For a compatible report with \(m,v>0\), write \(J(\rho)\) for the infimum of \(V/v\) at that report. Then
+\begin{equation}\label{eq:plateau}
+\begin{aligned}
+ J(\rho)&=K_d                  &&(0<\rho<G_0^\circ),\\
+ J(\rho)&=K^{(2)}              &&(G_0^\circ\le\rho<G_1^\circ),\\
+ J(\rho)&>K^{(2)}              &&(\rho\ge G_1^\circ).
+\end{aligned}
+\end{equation}
+On the second range, the infimum for the area is attained exactly when \(d=3,\ c=1\).
+\end{theorem}
+
+\topic{Example}
+For \(N=6,c=2\), the first two sets are \(\{2,5,6\}\) and \(\{2,4,6\}\). The two displayed orders become infeasible at \(7/12\) and \(37/60\), respectively. On the entire interval \([7/12,37/60)\) the lower factor is \(132/37\). At its left edge, nine of 15 words are feasible and their upper extreme is 5, attained by \(\cc\dd\dd\dd\dd\cc\). See \texttt{ratios.csv}.
+
+\topic{Meaning of the ordering}
+We rank the per-word lower limits. The values of \(V/v\) themselves vary continuously within many words. In particular, \(K^{(2)}\) is not a second-smallest value of \(V/v\) over individual records. The second range has width \(2/[(c+1)(c+2)(c+3)]\), so it can be narrow. The variance \(V\) is an extra feature of the fitted distribution, generally absent from the four reported numbers.

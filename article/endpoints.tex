@@ -1,0 +1,22 @@
+\subpage{Connectedness and inclusion of the lower endpoint}\label{sec:ends}
+
+\begin{theorem}[The identified set]\label{thm:interval}
+Suppose the inputs are compatible, and set \(U=cH+\max_r b_r\) for \(m>0\). In either convention, \(\calI\) is one interval from \(L\) to \(U\). Theorem~\ref{thm:upper} tests the upper endpoint. The lower endpoint is included precisely when
+\begin{equation}\label{eq:attain}
+ c=0\quad\text{or}\quad
+ \left(c=1,\quad L=F_N^-,\quad H\le m+\sqrt{N(N-1)v}\right).
+\end{equation}
+If \(m=0\), compatibility requires \(v=0\) and the set is \((0,cH]\) for \(c>0\), or \(\{0\}\) otherwise.
+\end{theorem}
+\begin{proof}
+The zero case follows by placing all exits at zero. Suppose \(m>0\). Take a maximizing class in Theorem~\ref{thm:upper}. For its compressed records, place the \(e\) early losses at zero and any terminal loss at \(x_a\). The main dates vary over a connected set by the squared coordinates in Lemma~\ref{lem:coords}. For every censoring below \(H\), give the subject a fraction \(\alpha\in(0,1]\) of the distance from censoring to \(H\). All other losses contribute \(H\). This gives a continuous image with infimum \(F_a^-\) by density and supremum \(U\).
+
+For each record with exit dates \(t_i\), the same interpolation gives \((\sum_i(t_i\wedge H),U_{\rm rec}]\), or the singleton if the limits coincide. Here \(U_{\rm rec}\ge F_N^-\ge F_a^-\). The compressed interval contains every point strictly between \(F_a^-\) and \(U\). Any interval coming from below reaches \(F_a^-\) or crosses it, and its upper endpoint belongs. This leaves no hole, even at a shared limit.
+
+If \(c=0\), compactness suffices. For a minimum with \(c>0\), all losses must occur at or after \(H\), or a latent lifetime could be shortened. Also \(\tau\ge H\), since otherwise censorings could first be moved to \(\tau\). Split immediately after the last death strictly before \(H\), at \(t\), using \(t=0\) if none. Keep an entire tie of deaths at \(t\) on the early side. Let \(k\ge c\) subjects remain. Restarted at \(t\), their area is \(m'\ge H-t>0\). Compress this suffix alone. Each earlier tail area equals \(\int_{x_i}^t S(u)\,du+(k/N)m'\). The later variance contributions scale by \((k/N)^2\). Hence both summaries are preserved. Losses moved to \(t\) follow the deaths there.
+
+If any censoring can be moved to \(t\), choose its lifetime in \((t,H)\). Every other later contribution was already \(H\) and cannot increase. If no deaths remain, only one terminal censoring is needed at the residual stop. Hence a minimum requires \(c=r=1\). 
+
+When \(c=r=1\) the \(N\) main dates have equal weight, with the last used for the loss in a supported construction. At a minimum this last date is at least \(H\), so its contribution agrees with the capped true time. Conversely a complete minimizing vector can be used whenever its maximum is at least \(H\). The complete minimum bounds the global infimum from above by approximating the terminal contribution. If \(F_N^-<Nm\), every such minimizer has a date beyond \(H\). If \(F_N^-=Nm\), every complete vector minimizes. Its largest possible entry is
+\(m+\sqrt{N(N-1)v}\), from the one-versus-rest split with equal smaller entries. This proves \eqref{eq:attain}, including \(N=1\).
+\end{proof}

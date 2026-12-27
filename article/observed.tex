@@ -1,0 +1,32 @@
+\page{Checking for observation through a specified horizon}\label{sec:through}
+
+A second way to check the lower endpoint in Theorems~\ref{thm:interval} and \ref{thm:box} is to ask whether a proposed total \(Z\) can occur without any loss before \(H\) and with \(\tau\ge H\). Suppose \(c\ge1\) and define
+\[
+ Q=\min\big(\tau,\min_{i\text{ lost}} C_i\big).
+\]
+An actual lower minimum requires \(Q\ge H\), as in Section~\ref{sec:ends}. Under this condition the fitted area through \(H\) is the observed total through \(H\) divided by \(N\). Appendix~\ref{sec:short} reduces this test to at most three integer indices.
+
+\begin{proposition}[An observed total]\label{prop:through}
+Use closed reporting intervals as in Theorem~\ref{thm:box}, possibly singletons. Put \(b=Z/N\) and \(m_0=\max(m_-,b)\). Require \(cH\le Z\le NH\) and \(m_0\le m_+\). For each integer \(c\le k\le\lfloor Z/H\rfloor\), put \(j=N-k\), \(S=Z-kH\), \(\ell=\lfloor S/H\rfloor\), and define
+\begin{align*}
+ D_k(m)&=(jm-S)^2/(Njk),\\
+ E_k&=\big[\ell H^2+(S-\ell H)^2-S^2/j\big]/N^2,\\
+ B_k&=(k-c)/(k-c+1),\quad
+ U_k(m)=D_k(m)+E_k+B_k(m-b)^2.
+\end{align*}
+Take \(D_k=E_k=0\) for \(j=0\). Under either stop rule, a record with this \(Z\) and \(Q\ge H\) exists precisely if some such \(k\) satisfies
+\[
+ D_k(m_0)\le v_+,\qquad U_k(m_+)\ge v_- .
+\]
+Require a strict second inequality if \(k>c>1\) and \(m_+>b\).
+\end{proposition}
+
+\begin{proof}
+Designate \(j\) early deaths in \([0,H]\), with dates \(x_i\) summing to \(S\), leaving \(k\) subjects at \(H\). Split a tie at \(H\) with these deaths first. Conversely concatenate at \(H\), preserving deaths before losses. The restarted summary has mean \(m'=N(m-b)/k\) and variance \(v'\). Successively removing the \(j\) equal shares \(1/N\) in \eqref{eq:inputs} gives
+\begin{equation}\label{eq:prefixvar}
+ N^2v=\sum_{i=1}^j(x_i-m)^2+k(H+m'-m)^2+k^2v'.
+\end{equation}
+Indeed, each early split contributes its between-group sum of squares as in Theorem~\ref{thm:compress}, and all later tails scale by \(k/N\).
+
+At fixed \(m\) the early square sum ranges from equal dates to filling dates up to \(H\), by interpolation. The residual variance is zero for \(k=c\) or \(m'=0\). Otherwise it ranges up to \(B_k(m')^2\) by \eqref{eq:classes}, strictly for \(c>1\). Thus \(v\) ranges from \(D_k(m)\) to \(U_k(m)\). These endpoints increase weakly on \([m_0,m_+]\) since \(S\le jb\). The lower endpoint alone traces a continuous interval, which the final vertical interval extends to \(U_k(m_+)\). In the strict case \(U_k\) increases strictly, so an earlier report cannot restore the missing endpoint.
+\end{proof}

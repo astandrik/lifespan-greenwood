@@ -1,0 +1,31 @@
+\subpage{Fewer blocks when few subjects are lost}\label{sec:runs}
+
+Many coefficients in a single order can be pooled before optimization. This matters for lifespan tables with tens of deaths and just one or two losses.
+
+\begin{proposition}[Pooling consecutive deaths]\label{prop:runs}
+Fix a feasible word. It suffices to try the distinct cuts \(k\in\{J_0,\ldots,J_{a-1},N\}\). Put \(t=\max\{j:0\le j<a,\ J_j\le k\}\). Some relaxed optimizer has at most \(\min(t,c+1)\) constant blocks in \(z_1,\ldots,z_t\), followed by a possibly empty constant tail \(z_{t+1},\ldots,z_{a-1}\). The cost per word is
+\[
+ O\big(N+(d+1)\min(d,c+1)\big)
+\]
+arithmetic operations, with \(O(N)\) working memory.
+\end{proposition}
+\begin{proof}
+The first \(J_0\) exit dates are zero. For each \(0<i<a\), positions \(J_{i-1}+1\) through \(J_i\) have the same date \(x_i\). Any remaining positions are at \(x_a\). A cut inside a tied group has a cost linear in its position, so a group boundary suffices. The first \(J_0\) zero dates can always be included.
+
+Fix \(k=J_t\), or use \(t=a-1\) for \(k=N\). The rewards \(h_i\) vanish for \(i>t\). Write \(s_k=N-k\), \(y_i=N-J_{i-1}=Y_i\) and
+\(\ell_i=J_i-J_{i-1}-1\) for \(1\le i\le t\). Using \(k\ge J_i\) in both terms of \(h_i\) gives
+\begin{equation}\label{eq:run}
+ \frac{h_i}{\gamma_i}
+ =\frac{y_i}{p_{i-1}}(s_k+y_i\ell_i).
+\end{equation}
+This includes the final slot under either convention. When \(\ell_i=0\) and \(i<t\), the next \(y_{i+1}/p_i\) equals \(y_i/p_{i-1}\). Split after every positive \(\ell_i\). In each resulting group the slopes are equal up to the last one, which can only be larger. For each such group \(A\), oppositely ordered slopes and coordinates give, by weighted Chebyshev and Cauchy--Schwarz,
+\[
+ \sum_A h_i z_i\le \Big(\sum_A h_i\Big)\frac{\sum_A\gamma_i z_i}{\sum_A\gamma_i}
+ \le \Big(\sum_A h_i\Big)\sqrt{\frac{\sum_A\gamma_i z_i^2}{\sum_A\gamma_i}} .
+\]
+Replacing the group by this root mean square preserves the energy, the cap and the order, and cannot lower the reward. Pool the zero-reward tail in the same way. It can absorb energy even when it has no effect on the objective.
+
+There are at most \(c+1\) groups and \(t\le d\) prefix indices. Precompute prefix sums of \(\gamma_i\) and the split positions in one pass. Each group weight then costs one subtraction. Its reward telescopes to the difference of two \(b\)'s. Apply the previous scan to these groups for each of at most \(d+2\) cuts.
+\end{proof}
+
+\noindent This reduces work within a word. The outer factor \(\binom Nc\) remains. The blocks describe an optimum in the closure, so the activity test must still precede pooling.

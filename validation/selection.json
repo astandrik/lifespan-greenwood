@@ -1,0 +1,18 @@
+{
+  "prior_loss": {
+    "plates": 651,
+    "records": 23190
+  },
+  "under_three": {
+    "plates": 0,
+    "records": 0
+  },
+  "none_after_day_ten": {
+    "plates": 0,
+    "records": 0
+  },
+  "included": {
+    "plates": 89,
+    "records": 3143
+  }
+}

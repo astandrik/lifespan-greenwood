@@ -1,0 +1,23 @@
+\page{Small records that distinguish the cases}\label{sec:example}
+\topic{One report, three possible orders}
+For the opening example \(N=3,\ c=1,\ m=5/4,\ v=1/6,\ H=3\), use the supported convention. The following intervals are in units of the \emph{mean}.
+\begin{table}[ht]\tabformat
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Order & Information on dates & Compatible \(M_H\)\\
+\midrule
+\(\cc\dd\dd\) & Deaths at \(5/4\pm1/\sqrt3\) & \((5/6,11/6]\)\\
+\(\dd\cc\dd\) & Deaths at \(1/4,\ 7/4\) & \((3/4,5/3]\)\\
+\(\dd\dd\cc\) & Three main dates sum to \(15/4\) & \((5/4,5/3]\)\\
+\bottomrule
+\end{tabular*}
+\caption{A censoring before both deaths maximizes the mean. A censoring between them gives the infimum.}\label{tab:three}
+\end{table}
+
+In the middle row of Table~\ref{tab:three}, put the loss at \(1/4\) and let the hidden lifetime decrease to \(1/4\) from above. In the last row, the maximum of three main dates ranges from \(7/4\) to \(9/4\), by \eqref{eq:mom}. The extremes use \((1/4,7/4,7/4)\) and \((3/4,3/4,9/4)\), respectively. All dates lie below the cap. The largest possible completion replaces \(7/4\) by 3. The union is exactly \((3/4,11/6]\).
+
+\topic{An open upper end at positive error}
+Set \(N=4,c=1,m=H=1,v=2/9\). If the last exit is a death, \(a=3,J=5\), and the unique decreasing pack for \(b=2\) is \((2,1,0)\). Any larger \(b\) gives \(F_0(b)<5\). A censoring strictly before a death at zero is impossible. With a last censoring, \(F_1(2)=6<68/9=J\). Hence \(3/4\) is a supremum of means that no record attains. This example lies strictly below the variance ceiling in both classes.
+
+\topic{One loss, two stop conventions}
+With \(N=2,c=1,m=1,v=1/8,H=1\) only \(\dd\cc\) is feasible. The death is at \(1/2\) and \(\tau=3/2\). Support forces the lost subject to contribute 1, giving \(M_H=3/4\). With extension, a loss at \(1/2\) is allowed. The resulting set is \((1/2,3/4]\).

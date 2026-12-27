@@ -1,0 +1,28 @@
+\subpage{Withholding a known death date}\label{sec:manual}
+
+The \href{https://citpaging.org/portal/intervention/NatureComm_manual_baseline}{manual CITP baseline file} for Lucanic et al.~\cite{lucanic} supplied a second test. We fixed a masking rule before opening its rows for this check. Of 740 plates, 651 (23,190 records) had prior censor flags. All remaining 89 plates (3,143 records) met both additional criteria of at least three deaths and a death after day 10. Event, observation, plate and experiment IDs did not overlap across files. Both files were accessed on 26 December 2026.
+
+On each eligible plate we selected one subject recorded as dying after day 10 by a fixed hash of the event identifier. We replaced its death by a loss at day 10, recomputed the four numbers to the new last exit, then withheld the dates. This creates a strict loss by design. We compare with the mean of the original \emph{recorded} ages capped at \(H\), without interpreting day-level scores as exact biological death times.
+
+\begin{table}[ht]\tabformat
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+ & & &\multicolumn{4}{c}{Mean widths} &\multicolumn{2}{c}{Min.\ gain}\\
+\cmidrule(lr){4-7}\cmidrule(l){8-9}
+Source & \(H\) & Plates & Mom. & Count & Sharp & Dates & Mom. & Count\\
+\midrule
+\rows{maskedrows}
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Gains in both files.} Days with equal weight per plate. The last two columns give the smallest increase in the lower bound on an individual plate. The nonnegative moment correction and the Cauchy bound agree on these inputs. Archive uses only plates with explicit losses. Masked creates one loss per complete plate.}
+\label{tab:masked}
+\end{table}
+
+All 178 recorded means were included. Two equalled the upper limit at the primary cap of 30 days. On masked plates mean width fell by 19.4\% against Count at 30 days and 26.7\% at 60 days. For the 12 archive plates at 60 days it decreased by 27.5\% relative to Count and by 39.9\% relative to the moment bound. These are changes in mean width, without a sampling or treatment interpretation.
+
+\topic{An auditable example}
+Plate 10001200 has 34 death records. We masked a death on day 24. All 33 remaining dates exceed 10, sum to 738, and have square sum 16,936. Hence \(m=246/11\) and \(v=(16936-33m^2)/33^2=4748/11979\). At \(H=30\), the winning lower cut is \(k=32\) with the loss first. The positive block has weight \(31/66\) and reward 31. Equations~\eqref{eq:inf} and \eqref{eq:pack} give
+\[
+ M_{30}\in\left(\frac{4143}{187}-\sqrt{\frac{73594}{104907}},\,\frac{384}{17}\right].
+\]
+The recorded mean is \(381/17\), strictly inside this interval.

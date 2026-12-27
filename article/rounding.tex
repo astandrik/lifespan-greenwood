@@ -1,0 +1,16 @@
+\page{Rounding can change the optimal order}\label{sec:round}
+For two recorded deaths and one loss, measure time in days and hold \(m=1,\ H=3\) fixed. In Figure~\ref{fig:jump} the set changes discontinuously at two different values of the reported variance.
+
+\begin{figure}[ht]\centering
+\includegraphics[width=\linewidth]{figs/changes.pdf}
+\caption{\textbf{A larger reported error can remove the most adverse history.}
+Shading shows the region between the bounds for \(N=3,c=1\) with support. At jumps, filled dots give the actual limit function and hollow dots its other one-sided limit. Endpoint attainment is specified below.}
+\label{fig:jump}
+\end{figure}
+
+For \(\cc\dd\dd\) the two times are \(1\pm\sqrt{2v}\), requiring \(v<1/2\) because the first death must be positive. The lower limit is \(2/3\). For \(\dd\cc\dd\), the times are \(1-\sqrt{6v}\) and \(1+\sqrt{6v}/2\). Thus the lower limit is \(1-\sqrt{6v}/2\) for \(0<v\le1/6\). Finally \(\dd\dd\cc\) gives three equally weighted dates totaling 3 and a lower limit of 1. The infimum is the least available limit. The supremum equals \(5/3\) for \(v<1/2\), then \(3/2-\sqrt{18v-3}/6\) up to \(v=2/3\), by \eqref{eq:pack}. It is always included. Only at \(v=2/3\) does the lower limit belong.
+
+\topic{Why a four-corner check can fail}
+Now take \(H=4\) and \(1\le m\le 11/10\). The analogous three lower limits are \(2m/3,\ m-\sqrt{6v}/2,\ m\). Their variance cutoffs scale by \(m^2\). For \(1/8\le v\le1/4\) the middle order gives its least value \(1/2\) at \(m=1,v=1/6\). All four corners are feasible, yet all give strictly higher infima. The full answer is \((1/2,31/15]\).
+
+For \(1/2\le v\le3/5\) the first order is possible for \(m>1\) close to 1 and \(v=1/2\), but impossible at \(m=1\). Its limit \(2/3\) is the infimum for the box, although no fixed pair in the box has that infimum. Fixing \(m=1\) instead removes this order entirely and raises the lower limit to 1.

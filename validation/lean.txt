@@ -1,0 +1,25 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+OrderKernels.lean 968dbcd73ab3f59d01679aff7a8a78b7905bdcecc62625cce2c86eb07a9e576a
+BlockSlide.lean b401cba46f0f693f6612fad37ef64f1a004acb17e6cc697b849687a8ac266cbd
+Exchange.lean af2e8ffb7dd937eb9a535c7652c896d563a651d75345afe88fe0dc1c22eda52b
+Contracts.lean 1727a4730c1f671236da8490a48f8ab6d80b1773a5e270e01861c4405af30e6d
+'RiskExchange.compareId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiskExchange.baseTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiskExchange.baseThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiskExchange.edgeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiskExchange.energyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiskExchange.addRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderKernels.tailGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderKernels.chebyshev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderKernels.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderKernels.prefixGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderKernels.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockSlide.gapId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockSlide.slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockSlide.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockSlide.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockSlide.supportId' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrderKernels with --fresh
+replaying BlockSlide with --fresh
+replaying Exchange with --fresh
+PASS sixteen signatures and axiom inventories. Three modules replayed.

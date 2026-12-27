@@ -1,0 +1,27 @@
+\subpage{Compatibility and the upper endpoint}\label{sec:packing}
+
+With \(m>0\), class \(r\) is feasible precisely when
+\begin{equation}\label{eq:classes}
+ 0\le v\le m^2(a-1)/a,\quad \text{with strict upper bound if } e>0,\ a>1.
+\end{equation}
+Indeed the largest square sum at total \(A\) is \(A^2\), uniquely up to order at \((A,0,\ldots,0)\). Mixing with the constant vector realizes every intermediate square sum. A positive first date, when required, excludes the nonconstant extreme. By Lemma~\ref{lem:coords} the relaxed vectors of a feasible compressed word form its closure. When \(d=0\) the single main date is \(m\).
+
+Let \(P_j(b,L)\) fill \(j\) entries, largest first, with total \(b\), each at most \(L\). Fill to capacity, use at most one partial entry and put zeros elsewhere. Empty totals give zeros. For \(0\le b\le d(m\wedge H)\) define the following decreasing vectors.
+\begin{equation}\label{eq:pack}
+ R_r(b)=
+ \begin{cases}
+ (A,0,\ldots,0)&r=0,\ b\le H,\\
+ (A-b+H,\ P_{a-1}(b-H,H))&r=0,\ b>H,\\
+ (A-b,\ P_{a-1}(b,H\wedge(A-b)))&r=1 .
+ \end{cases}
+\end{equation}
+Write \(F_r(b)=\|R_r(b)\|_2^2\) and \(b_r=\max\{b:F_r(b)\ge J\}\) on this domain.
+
+\begin{theorem}[Upper endpoint]\label{thm:upper}
+The supremum of \(Z\) is \(cH+\max_r b_r\) over feasible classes. It belongs to the set exactly when some maximizing class has \(e=0\), or \(F_r(b_r)>J\), or every entry of \(R_r(b_r)\) is positive.
+\end{theorem}
+\begin{proof}
+Among ordered vectors of total \(A\) with \(B\ge b\), the largest \(l\) entries sum to at most \(A-[b-(l-r)H]_+\). When \(r=1\) their sum is also at most \(l(A-b)\). The minimum of the applicable bounds is the prefix sum of \eqref{eq:pack} for every \(l\). The displayed pack is feasible for \(B\ge b\). For the pack \(x\) and any decreasing competitor \(y\), summation by parts gives \(\sum_i y_i(x_i-y_i)\ge0\). Hence \(\sum_i(x_i^2-y_i^2)\ge\sum_i(x_i-y_i)^2\), with a unique maximizing vector in sorted order. Interpolating with the constant vector preserves \(B\ge b\) and provides all square sums from \(am^2\) to \(F_r(b)\). Strict slack permits a positive first date. Equality forces the pack itself. Apply Theorem~\ref{thm:compress} and density to get the assertion.
+\end{proof}
+
+\noindent The test concerns \(B\ge b\). No arbitrary value \(B=b\) is presumed feasible. The ceiling is continuous, nonincreasing and piecewise quadratic. Its possible interior knots are \(jH\) and, for \(r=1\), \(A-H\) and \(A-A/j\), \(1\le j\le a\). Test the right endpoint first. Otherwise bracket the transition by the two endpoints and bisect each increasing list, ignoring knots outside the bracket. The resulting interval has no interior knot. With integer division, each test costs a constant number of arithmetic operations. Thus \(O(\log(N+1))\) operations and at most one square root per class suffice, excluding bit costs.

@@ -1,0 +1,29 @@
+\page{A constant-size test for a proposed total}\label{sec:short}
+
+Proposition~\ref{prop:through} lets the same integer \(k\) satisfy both inequalities. In fact it suffices to minimize the lower expression and maximize the upper expression separately. This shortcut applies to the test at a specified \(Z\). Computing the infimum over all histories in Theorem~\ref{thm:lower} still requires a search.
+
+\topic{The common value}
+After the initial checks in Proposition~\ref{prop:through}, put
+\[
+ q=\lfloor Z/H\rfloor,\quad r=Z-qH,\quad x=m-b,\quad y=H-b,\quad
+ C_*=\frac{qH^2+r^2-Nb^2}{N^2}.
+\]
+Using \(\ell=q-k\) in the early square sum gives
+\begin{align*}
+ D_k+E_k&=C_*+2xy/N+(1/k-1/N)x^2,\\
+ U_k&=C_*+2xy/N+
+ \left(1-\frac1N-\frac{c-1}{k(k-c+1)}\right)x^2 .
+\end{align*}
+The first expression decreases weakly with \(k\), the second increases weakly. They agree at \(c\). Thus
+\(D_k\le D_k+E_k\le U_c\le U_k\).
+The final inequality is strict whenever the upper endpoint for \(k\) is open. At each mean the variance intervals therefore share the point \(U_c\). Their highest limit is \(U_q\). It is missing precisely when \(q>c>1\) and \(m>b\).
+
+\topic{The two lower candidates}
+For \(k<N\),
+\[
+ D_k(m)=\frac1N\left(\frac{N-k}{k}x^2+2xy+\frac{k}{N-k}y^2\right).
+\]
+The derivative in the real interpolation of \(k\) is \(-x^2/k^2+y^2/(N-k)^2\). At \(m=m_0\), clip \(Nx/(x+y)\) to \([c,q]\) and compare its two nearest bracketing integers. If \(y=0\), take \(k=N\). If \(x=0<y\), take \(c\).
+
+\topic{A witness size}
+Let \(k_*\) minimize the lower expression at \(m_0\). Test \(D_{k_*}(m_0)\le v_+\) and \(U_q(m_+)\ge v_-\) with the strictness rule above. If both pass, use \(q\) when \(D_q(m_0)\le v_+\). Otherwise \(U_c(m_0)\ge D_q(m_0)>v_+\), so \(k_*\) itself works. This gives a constant number of arithmetic tests with a floor operation. The implementation uses integer square roots for single-radical inputs. No bound on bit cost is intended.

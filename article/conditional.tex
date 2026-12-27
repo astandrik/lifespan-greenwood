@@ -1,0 +1,19 @@
+\subpage{If the area and its error are fixed as well}\label{sec:fixed}
+
+For \(m,v>0\) put \(\rho=v/m^2\). Work with a feasible word and set \(s_i=z_i^2/m^2\), \(s_0=1\), \(s_a=0\), and \(\lambda_j=s_j-s_{j+1}\) for \(0\le j<a\). Write \(G_j=\sum_{i=1}^j\gamma_i\) and \(A_j=1/p_j-1\). Then
+\[
+ (\rho,V/m^2)=\sum_{j=0}^{a-1}\lambda_j(G_j,A_j),\quad
+ \sum_j\lambda_j=1,\quad \lambda_j\ge0,\quad
+ \lambda_j>0\ (j\in I_w).
+\]
+This follows by summation by parts. Conversely, the tail sums of the weights give the \(s_i\). Lemma~\ref{lem:coords} then recovers the main dates and allows a compatible placement of losses. In the closure we obtain a convex polygon, possibly a segment, with successive slopes \(W_i\) in decreasing weak order.
+
+\topic{Two boundaries of the polygon}
+The lower boundary is the chord from the origin to the last point. The infimum of \(V/v\) is its slope \(R(Y)\). If the slopes differ, each interior node lies strictly above the chord and a positive weight at a slope change is mandatory. Thus the lower value belongs precisely when all formal risks \(Y_i\), including those with zero tail area, are consecutive. The upper boundary follows the successive slopes, giving supremum
+\begin{equation}\label{eq:upperV}
+ \frac1{\rho}\sum_{i<a}W_i\big((\rho\wedge G_i)-(\rho\wedge G_{i-1})\big).
+\end{equation}
+To test inclusion, fill \(s_i\) from the left to 1 with at most one fractional entry until \(\sum\gamma_i s_i=\rho\). Within each constant block of \(W_i\), replace these \(s_i\) by their \(\gamma_i\)-weighted mean. Check every strict gap in this averaged vector, including any required gaps at 0 or \(a-1\). This suffices. It is necessary because the prefix weight at each slope change must equal its cap, fixing each block sum. Strict drops at block boundaries force distinct block means. No mandatory interior gap lies inside a constant block.
+
+\topic{Over all words}
+Take the union of the per-word slices. A limiting value is included if it belongs in any optimizing word. The union may have gaps. For \(N=3,c=2,m=1,v=1/6\) it is exactly \(\{2,3\}\). If \(a_0<N\), the count optimum survives precisely for \(0<\rho<1/2+1/(N-a_0+2)-1/N\). At equality, saturation violates a mandatory gap of the unique minimizing word. Above it, the word is infeasible. For \(a_0=N\) every defined ratio equals \(N\). If \(v=0\), both variances vanish and the ratio is undefined.

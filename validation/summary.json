@@ -1,0 +1,274 @@
+{
+  "rows": [
+    {
+      "row": 12,
+      "N": 75,
+      "c": 2,
+      "m": "22.701",
+      "s": "0.712",
+      "quick": {
+        "lo": {
+          "a": "159001/4000",
+          "b": "1429326919/4000000",
+          "approx": "20.847029911"
+        },
+        "hi": {
+          "a": "3554419/150000",
+          "b": "0",
+          "approx": "23.696126667"
+        }
+      },
+      "KM": {
+        "lo": {
+          "a": "45401/2000",
+          "b": "361/512",
+          "approx": "21.860810697"
+        },
+        "hi": {
+          "a": "3554419/150000",
+          "b": "0",
+          "approx": "23.696126667"
+        },
+        "word": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDCCD",
+        "k": 75,
+        "upper_classes": [
+          0
+        ],
+        "lower_included": false,
+        "upper_included": true
+      },
+      "case": {
+        "lo": {
+          "a": "141203/6250",
+          "b": "29241/62500",
+          "approx": "21.908480000"
+        },
+        "hi": {
+          "a": "3554419/150000",
+          "b": "0",
+          "approx": "23.696126667"
+        },
+        "lower_included": false,
+        "upper_included": true
+      }
+    },
+    {
+      "row": 16,
+      "N": 67,
+      "c": 0,
+      "m": "33.910",
+      "s": "1.097",
+      "quick": {
+        "lo": {
+          "a": "187819/4000",
+          "b": "761416109/4000000",
+          "approx": "33.157865306"
+        },
+        "hi": {
+          "a": "67821/2000",
+          "b": "0",
+          "approx": "33.910500000"
+        }
+      },
+      "KM": {
+        "lo": {
+          "a": "929647/26800",
+          "b": "2505373/1072000",
+          "approx": "33.159562681"
+        },
+        "hi": {
+          "a": "67821/2000",
+          "b": "0",
+          "approx": "33.910500000"
+        },
+        "word": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+        "k": 65,
+        "upper_classes": [
+          0
+        ],
+        "lower_included": true,
+        "upper_included": true
+      },
+      "case": {
+        "lo": {
+          "a": "929647/26800",
+          "b": "82677309/35912000",
+          "approx": "33.171014214"
+        },
+        "hi": {
+          "a": "67821/2000",
+          "b": "0",
+          "approx": "33.910500000"
+        },
+        "lower_included": true,
+        "upper_included": true
+      }
+    },
+    {
+      "row": 32,
+      "N": 56,
+      "c": 2,
+      "m": "19.833",
+      "s": "0.872",
+      "quick": {
+        "lo": {
+          "a": "211531/5600",
+          "b": "52993869/128000",
+          "approx": "17.426044097"
+        },
+        "hi": {
+          "a": "1191009/56000",
+          "b": "0",
+          "approx": "21.268017857"
+        }
+      },
+      "KM": {
+        "lo": {
+          "a": "7933/400",
+          "b": "852607/795000",
+          "approx": "18.796902764"
+        },
+        "hi": {
+          "a": "1191009/56000",
+          "b": "0",
+          "approx": "21.268017857"
+        },
+        "word": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDCCD",
+        "k": 56,
+        "upper_classes": [
+          0
+        ],
+        "lower_included": false,
+        "upper_included": true
+      },
+      "case": {
+        "lo": {
+          "a": "444449/22400",
+          "b": "342139009/501760000",
+          "approx": "19.015714286"
+        },
+        "hi": {
+          "a": "1191009/56000",
+          "b": "0",
+          "approx": "21.268017857"
+        },
+        "lower_included": false,
+        "upper_included": true
+      }
+    },
+    {
+      "row": 36,
+      "N": 65,
+      "c": 1,
+      "m": "35.223",
+      "s": "1.189",
+      "quick": {
+        "lo": {
+          "a": "485557/10400",
+          "b": "282357469/1600000",
+          "approx": "33.403843281"
+        },
+        "hi": {
+          "a": "289288/8125",
+          "b": "0",
+          "approx": "35.604676923"
+        }
+      },
+      "KM": {
+        "lo": {
+          "a": "35443/1000",
+          "b": "1038159/390625",
+          "approx": "33.812758595"
+        },
+        "hi": {
+          "a": "289288/8125",
+          "b": "0",
+          "approx": "35.604676923"
+        },
+        "word": "CDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+        "k": 63,
+        "upper_classes": [
+          0
+        ],
+        "lower_included": false,
+        "upper_included": true
+      },
+      "case": {
+        "lo": {
+          "a": "35443/1000",
+          "b": "65404017/25000000",
+          "approx": "33.825544999"
+        },
+        "hi": {
+          "a": "289288/8125",
+          "b": "0",
+          "approx": "35.604676923"
+        },
+        "lower_included": false,
+        "upper_included": true
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "series": 1,
+      "method": "quick",
+      "lower_6_down": "9.461738",
+      "upper_6_up": "13.063471",
+      "lower_2_down": "9.46",
+      "upper_2_up": "13.07",
+      "lo_included": null,
+      "hi_included": null
+    },
+    {
+      "series": 1,
+      "method": "KM",
+      "lower_6_down": "9.463436",
+      "upper_6_up": "12.049690",
+      "lower_2_down": "9.46",
+      "upper_2_up": "12.05",
+      "lo_included": true,
+      "hi_included": false
+    },
+    {
+      "series": 1,
+      "method": "case",
+      "lower_6_down": "9.474887",
+      "upper_6_up": "12.002020",
+      "lower_2_down": "9.47",
+      "upper_2_up": "12.01",
+      "lo_included": true,
+      "hi_included": false
+    },
+    {
+      "series": 2,
+      "method": "quick",
+      "lower_6_down": "12.135825",
+      "upper_6_up": "18.178633",
+      "lower_2_down": "12.13",
+      "upper_2_up": "18.18",
+      "lo_included": null,
+      "hi_included": null
+    },
+    {
+      "series": 2,
+      "method": "KM",
+      "lower_6_down": "12.544740",
+      "upper_6_up": "16.807775",
+      "lower_2_down": "12.54",
+      "upper_2_up": "16.81",
+      "lo_included": false,
+      "hi_included": false
+    },
+    {
+      "series": 2,
+      "method": "case",
+      "lower_6_down": "12.557527",
+      "upper_6_up": "16.588963",
+      "lower_2_down": "12.55",
+      "upper_2_up": "16.59",
+      "lo_included": false,
+      "hi_included": false
+    }
+  ]
+}

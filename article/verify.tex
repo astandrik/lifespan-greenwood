@@ -1,0 +1,36 @@
+\page{Numerical and formal checks}\label{sec:verify}
+
+\topic{Independent calculations on small cases}
+Endpoint candidates are compared exactly. Printed values use rational enclosures. For \(1\le N\le5\), a face enumeration and a residual-cohort test agreed with 714 feasible interval calculations, counting both stop rules. An alternative upper test enumerated vertices for 240 linear threshold problems and agreed on 2,711 queries. Of 791 constructed histories, 336 had tied deaths and losses. For \(N\le4\), vertex and face enumeration checked 1,704 lower values and 3,744 upper thresholds for Theorem~\ref{thm:box}.
+
+Two pooling implementations sharing a final step agreed on 50,012 feasible word, energy and stop combinations through \(N=12\). For Theorem~\ref{thm:factor} we checked 8,178 nonempty risk sets through \(N=13\). For Theorem~\ref{thm:next} we independently ordered 2,095,572 words through \(N=20\) over 153 choices of counts in its domain.
+
+Proposition~\ref{prop:through} reproduced all 5,928 lower inclusion decisions on a grid of compatible inputs with losses. The abbreviated test of Appendix~\ref{sec:short} also agreed on 2,624 specified totals. For Theorem~\ref{thm:follow} we fixed a test horizon and intersected the simplex of normalized area increments with the first-loss constraint. A convex quadratic has a maximum at a vertex of this cut simplex. The minimum follows from Cauchy's inequality on the initial deaths. Testing the actual required gaps gave agreement on 7,106 compatible horizon queries, including 130 open and 240 closed contacts. These are finite tests.
+
+\topic{All tabulated inputs}
+The R package \texttt{survival} 3.8-12 reproduced the area and its squared error to absolute error below \(3\cdot10^{-14}\) per quantity. Separate R code reconstructed the masked subset and all 178 recorded means.
+
+The script \texttt{checkdata.py} imports no optimizer code. It checks both endpoints and inclusion on 584 archive inputs, 178 masked inputs and four hypothetical KM rows in Appendix~\ref{sec:worms}. All satisfy \eqref{eq:reg} strictly. For the 561 complete inputs it uses \eqref{eq:complete}. In the other 205, a cut with \(j=(k-c)_+\) or more deaths among its first \(k\) exits cannot improve or tie a claimed lower total \(L_0\) if
+\[
+ (N-k)H+\pos{jm-\sqrt{Nv j(N-j)}}>L_0 ,
+\]
+by Lemma~\ref{lem:bridge}. This excludes 586,684 of 637,370 pairs of words and cuts. For the other 50,686, the script takes successive farthest chords of maximum slope for cumulative rewards versus cumulative \(\gamma\). The chords dominate skipped points. Summation by parts and testing saturated prefixes verify every cut value is at least \(L_0\) with at least one equality. This checks the same geometry as pooling. A square-sum test validates the elementary upper bound as exact on 759 inputs. In the other seven it checks the quadratic for the pack directly.
+
+\page{Interpretation and research scope}\label{sec:scope}
+\topic{What should be reported}
+A mean and standard error alone leave basic questions open. State the time origin, the number entering follow-up, deaths and losses separately, how ties were resolved, the integration horizon and the variance formula. Indicate whether the reported error uses individuals or replicates. Preserve the counts by date and the reason for each exclusion. A recorded death attributed to a particular cause need not satisfy the strict right-censoring model for all-cause lifespan.
+
+Even complete observations can leave uncertainty after compression to a mean and its error if the cap cuts through the dates. With losses, width can also reflect actual missing follow-up. Our bounds isolate the total ambiguity compatible with the available numbers. Changing the horizon changes the target. A vector of pointwise extremes need not arise from the same history.
+
+\topic{Limitations}
+An earlier stop omitting known later deaths, changed variance weights, late entry, unexplained missing subjects or a known sampling grid requires separate analysis. The lower calculation can be expensive with many losses. Plates were equally weighted. The imposed loss in Section~\ref{sec:manual} tests a recording rule and does not model why subjects disappear in other studies. None of these comparisons estimates an intervention effect.
+
+Searches covered alphaXiv, OpenAlex, PubMed and publisher records. We compared statements and formulas where accessible. For~\cite{nemes} we checked the abstract and supplement, not the complete article. The original corollary of~\cite{mallows} was traced through~\cite{nagaraja}. Priority for the combined results remains open.
+
+\topic{Formal scope and contributions}
+Lean 4.37.1 checked 16 auxiliary rational statements on ordering, packing, exchange algebra and pooling. The three modules were replayed with \texttt{leanchecker}. This does not formalize the real-valued theorems, the map from histories, the whole algorithm or the data.
+
+{\small Anton Standrik posed the problem and directed the research. He personally checked the proofs, results, code and figures and takes responsibility for this work. OpenAI GPT-6 in Codex helped formulate and prove the results, search the literature, implement and run the analyses, formalize lemmas, draw figures and draft and revise the text. GPT-6.3 Astra in OpenResearch~\cite{orx} developed parts of the interval argument, endpoint tests and examples. A separate session of that model reviewed the draft without earlier reports, supplied the polygon argument and the common intersection in Appendix~\ref{sec:short}, checked revisions and independently recomputed 766 pairs of limits from aggregates. These were AI reviews. The paper has not had human peer review.\par}
+
+\smallskip
+{\small The \href{https://citpaging.org/portal}{CITP Data Portal} supplied the plate records. The NIH National Institute on Aging, Division of Aging Biology, supports that resource through grants U01 AG045844, U01 AG045864, U01 AG045829 and U24 AG056052.}

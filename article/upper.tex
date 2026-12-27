@@ -1,0 +1,27 @@
+\page{Two orders suffice for the upper bound}\label{sec:compression}
+
+Suppose first that \(m>0\). For a fixed class \(r\in\{0,1\}\) with \(r\le c\) and \(a=d+r\ge1\), write \(x_{(1)}\le\cdots\le x_{(a)}\) for the sorted entries of any vector. Let \(B(x)=\sum_{i=1}^d(x_{(i)}\wedge H)\). Thus for \(r=1\) we omit one largest entry. The largest completed total for a given record is \(B(x)+cH\).
+
+\begin{theorem}[Compression]\label{thm:compress}
+Every feasible record is weakly dominated in \(B\) by one of the same class with \(e=c-r\) censorings at zero and, if \(r=1\), one at \(\tau\). Its main dates \(w_1\le\cdots\le w_a\) are nonnegative and satisfy
+\begin{equation}\label{eq:mom}
+ \sum w_i=A=am,\qquad \sum w_i^2=J=am^2+a^2v.
+\end{equation}
+Require \(w_1>0\) when \(e>0\) and \(d>0\). Every such vector gives a feasible compressed record. The same transformation works simultaneously for all caps \(H>0\).
+\end{theorem}
+\begin{proof}
+Keep \(z\) and replace \(Y_i\) by \(a-i+1\). The resulting levels are \((a-i)/a\le p_i\). By \eqref{eq:recovery}, each new date \(u_i\) is at least \(x_i\). The formal distribution gives each \(u_i\) mass \(1/a\). Its mean is \(m\) and
+\[
+ v_0=\sum_{i<a}\frac{z_i^2}{(a-i)(a-i+1)}
+ =\frac{1}{a^2}\sum_i (u_i-m)^2\ \ge v .
+\]
+Indeed, \(az_i=(a-i)(\bar u_{>i}-u_i)\), where the bar denotes the mean of the remaining entries. Splitting off the smallest remaining entry contributes \((a-i)(\bar u_{>i}-u_i)^2/(a-i+1)\) to the centered sum of squares. These contributions telescope.
+
+For \(v_0>0\) put \(t=\sqrt{v/v_0}\) and \(w_i=tu_i+(1-t)m\). For \(v_0=0\) take \(w_i=m\). This gives \eqref{eq:mom}. Concavity on ordered vectors and the mean of the first \(d\) entries give
+\[
+ B(w)\ge t B(u)+(1-t)d(m\wedge H)\ge B(u)\ge B(x)
+\]
+when \(v_0>0\), with the constant case immediate. If \(v>0\), then \(z_1>0\). Unless all \(e\) movable censorings preceded the first death, \(Y_1>a\), so \(v_0>v\) and \(w_1>0\). Otherwise that first date was already positive when required. At zero variance use \(m>0\). Conversely the indicated placement realizes \eqref{eq:mom}, with the largest entry serving as \(\tau\) when \(r=1\).
+\end{proof}
+\topic{What has been compressed}
+No subject is removed. The \(a\) dates carrying probability in the compressed KM law account for \(d\) deaths and at most one loss. Another \(e\) subjects leave at zero but can each live to the cap. Their contributions remain in the denominator \(N\). The construction first increases dates and then restores the error. The second operation need not increase each individual date.

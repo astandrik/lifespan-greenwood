@@ -1,0 +1,22 @@
+\subpage{Connecting the reports and deciding inclusion}\label{sec:graph}
+
+\topic{A continuous choice for every report}
+For \(c>0\) use the class ending with a censoring, and for \(c=0\) use the class ending with a death. This gives the largest possible \(a\). It is feasible for every compatible report, by \eqref{eq:classes}. At a positive \(m\) and \(a>1\), take the compressed vector
+\[
+ \underbrace{m-b,\ldots,m-b}_{a-1},\quad m+(a-1)b,
+ \qquad b=\sqrt{av/(a-1)} .
+\]
+For \(a=1\) take the single date \(m\). Give every censoring its full contribution \(H\). The resulting total depends continuously on \((m,v)\), including at \(m=0\) where it equals \(cH\). At zero use deaths followed by censorings at zero.
+
+In \((m^2,v)\) the compatible reports form a convex set by \eqref{eq:classes}, possibly missing the sloping edge except for the origin. For \(a=1\) use \(v=0\). The continuous choice connects all the interval fibers of Theorem~\ref{thm:interval}. This proves connectedness in Theorem~\ref{thm:box}, even when a fiber is a single point. \hfill\(\square\)
+
+\topic{Testing activity before closing the constraints}
+For a positive mean, a word with \(G>0\) is automatically active when \(v_+>0\) and \(v_-<Gm_+^2\). Take \(m=m_+\) and choose an energy in \((0,Gm_+^2)\) inside the reported interval. When \(v_-=Gm_+^2\), only the upper energy face at \(m_+\) is available. Test its strict gap conditions as in Section~\ref{sec:blocks}. If \(v_->Gm_+^2\), the word cannot occur. For \(G=0\), require both \(v_-=0\) and the zero-energy gap test at \(m_+\). For \(v_+=0\), apply that same gap test. If \(m_+=0\), require \(v_-=0\) and \(I_w=\varnothing\).
+
+\topic{When the lower endpoint belongs}
+For \(c=0\), the admissible complete vectors form a compact set. For \(c\ge2\), the argument with the remaining subjects in Theorem~\ref{thm:interval} excludes attainment at every pair of summaries. For \(c=1\) write \(L=L_{\rm box}\) and use the starred pair of Theorem~\ref{thm:box}.
+
+Indeed \(L\le F_N^-(m_*,v_*)\le F_N^-(m,v)\) by designating a last loss and by normalizing each cut. Attainment forces equality. If \(H\) exceeds every possible date at the starred pair, every cut capping any entry exceeds \(Nm_*\) and cannot decrease elsewhere. Only the uncapped cut at \(m=m_*\) could tie, with \(v\le v_*\), so no date reaches \(H\). Conversely, when the test passes, take any complete minimizer if \(F_N^-<Nm_*\). Its maximum exceeds \(H\). Only if \(F_N^-=Nm_*\) choose a vector maximizing its last date. Designate one maximum as the loss.
+
+\topic{Two groups}
+For groups whose constraints can be chosen separately, subtract the upper mean of one from the lower mean of the other and conversely. A difference endpoint belongs exactly when both contributing endpoints belong. A common unreported stop would couple the groups.

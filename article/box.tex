@@ -1,0 +1,32 @@
+\subpage{A rule for closed reporting intervals}\label{sec:box}
+Suppose \(m\in[m_-,m_+]\), \(v\in[v_-,v_+]\), all nonnegative, with no further reporting constraints. Square the endpoints of a standard-error interval first. Call a word active if at least one pair is feasible with its original strict gaps.
+
+\begin{theorem}[Reporting intervals]\label{thm:box}
+The box gives the empty set if \((m_+,v_-)\) is incompatible. Otherwise the compatible totals form one interval. The upper endpoint and its inclusion are those at \((m_+,v_-)\). For each active word with \(G>0\), evaluate its relaxed lower formula \eqref{eq:inf} at
+\begin{equation}\label{eq:critical}
+ m_w=\max\{m_-,\sqrt{v_-/G}\},\qquad
+ v_w=\min\{v_+,Gm_w^2\}.
+\end{equation}
+Use \((m_-,0)\) if \(G=0\). The smallest value is the infimum \(L_{\rm box}\) of compatible totals. Its inclusion is decided by \eqref{eq:attain} with \(L=L_{\rm box}\). When \(c=1\), evaluate the other terms there at the pair \((m_*,v_*)\) from \eqref{eq:critical} using \(G_*=(N-1)/N\), or \((m_-,0)\) for \(N=1\).
+
+When \(d\ge2\), \(m_->0\), \(v_->0\), the corner \((m_-,v_+)\) is feasible in all \(\binom Nc\) words exactly when
+\begin{equation}\label{eq:reg}
+ v_+\le m_-^2\left(\frac1{c+1}-\frac1N\right).
+\end{equation}
+\end{theorem}
+\begingroup\renewcommand{\qedsymbol}{}\begin{proof}
+In \((m^2,z_1^2,\ldots,z_{a-1}^2)\) the box and order define linear inequalities. For an active word we may again take the closure by weak inequalities. For \(m>0\) each cut has value
+\[
+ (N-k)H+m\left[b_0-\max_u \sum_{i<a}h_i u_i\right],
+\quad
+ 1\ge u_1\ge\cdots\ge u_{a-1}\ge0,\quad
+ \sum_{i<a}\gamma_i u_i^2\le v/m^2 .
+\]
+The inequality version has the same optimum as equality by moving toward the all-ones vector. Since \(\sum h_i=b_0-b_{a-1}\), the bracket is nonnegative. It decreases weakly with \(v/m^2\). Formula~\eqref{eq:critical} simultaneously minimizes \(m\) and maximizes this ratio in the closure. At \(m_w=0\) the infimum is zero. The \(d-1\) smallest possible terms of \(G\) telescope to the coefficient in \eqref{eq:reg}. At equality the minimal word \(\dd^{d-1}\cc^c\dd\) permits the saturated vector, since the only possible required gap is before the final death.
+
+For \(v_->0\), set \(t=\sqrt{v_-/v}\) and send each date including \(\tau\) to \(m_+-tm+tx\). This preserves strict gaps and gives the pair \((m_+,v_-)\). The new death total is at least \(tB+(1-t)d(m\wedge H)\ge B\), by concavity and the bound \(B\le d(m\wedge H)\) from Theorem~\ref{thm:compress}. For \(v_-=0\), take all deaths followed by all losses at \(m_+\). Thus the upper corner dominates even for attainment. The next page proves connectedness.
+\end{proof}\endgroup
+
+\topic{Keeping the limiting word}
+The critical mean \(m_w\) can be irrational. If \(m_w>m_-\), all coordinates \(z_i\) for \(1\le i<a\) equal \(m_w\). The only nonzero gap is the last, so the lower total is \(H\wedge(m_w/p_{a-1})\), or zero for a terminal censoring in \(\mx\). In all cases rational inputs require at most one radical per candidate cut.
+

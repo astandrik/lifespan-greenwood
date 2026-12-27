@@ -1,0 +1,24 @@
+\subpage{Computing the lower endpoint}\label{sec:blocks}
+
+\topic{Testing an order}
+Let \(G=\sum_{i<a}\gamma_i\). For \(m>0\), a value \(0<v<Gm^2\) always permits a strictly decreasing vector of squares, by slightly perturbing the constant \(v/G\) at the same weighted sum. When \(v=0\), require \(I_w\subseteq\{0\}\). At \(v=Gm^2\), require \(I_w\subseteq\{a-1\}\). Apply both tests if the two values coincide. Above the ceiling the word is impossible. If \(m=0\), require \(v=0\) and \(I_w=\varnothing\). In particular, a relaxed word with zero length at a required strict gap need not describe an actual record.
+
+\topic{Pooling adjacent slopes}
+Start with one block per index \(i<a\). A block \(A'\) has weight \(g=\sum_{i\in A'}\gamma_i\), reward \(h=\sum_{i\in A'} h_i\), and slope \(h/g\). Merge adjacent blocks whenever the left slope is smaller than the right, summing both weights and rewards. Repeat until slopes are nonincreasing. Denote the resulting slope at coordinate \(i\) by \(q_i\).
+
+\begin{lemma}\label{lem:pool}
+The maximum in \eqref{eq:inf} is attained in the relaxed problem at
+\(u_i=m\wedge(t q_i)\) with \(t\ge0\) chosen for energy \(v\), unless all positive slopes saturate first. In that case fill the zero-slope tail uniformly to reach \(v\).
+\end{lemma}
+\begin{proof}
+For decreasing \(z\), replacing the two slopes by their pooled average can only increase their weighted objective. The gain has the sign of the right slope minus the left, times the difference of the two weighted block means of \(z\). The pooled objective dominates the original one and agrees with it for blockwise constant vectors.
+
+The energy of \(u\) is continuous and increases from zero until saturation. For \(t>0\), \(0\le z_i\le m\) implies
+\[
+ 2t\gamma_i q_i(z_i-u_i)\le\gamma_i(z_i^2-u_i^2),
+\]
+since \((t q_i-u_i)(u_i-z_i)\ge0\). Summing proves optimality at equal energy. Zero energy is immediate. After saturation the remaining coordinates have no reward.
+\end{proof}
+
+\topic{Arithmetic cost}
+A stack uses at most \(a-2\) merges for \(a\ge2\). Scan the decreasing slopes, removing saturated blocks. With residual energy \(v'\) and \(Q=\sum h^2/g\) on the remaining blocks, the unsaturated reward is \(\sqrt{v'Q}\) for \(Q>0\). Thus the direct scan over all words and cuts takes \(O(N^2\binom Nc)\) arithmetic operations and \(O(N)\) working memory. The next result reduces the cost within each word.

@@ -1,0 +1,23 @@
+\page{What two simpler calculations leave out}\label{sec:baseline}
+Two inexpensive bounds help separate the gains from counting subjects and from enforcing the full order. Write \(q=c/N\) and \(B=\EE_P(X\wedge H)\). The fitted law assigns at least \(1/N\) to each observed death. Removing those shares leaves mass \(q\), so \(M_H\ge B-qH\). Moreover, \(P\) stochastically dominates the empirical law on the \(d\) deaths when \(d>0\). Indeed, before the \(i\)-th death its risk is at least \(d-i+1\), so multiplying the conditional survival factors gives at least \((d-i)/d\). The residual atom is at or beyond the last death. Thus
+\begin{equation}\label{eq:quick}
+ \max\left(0,\frac{m+H-\sqrt{(m-H)^2+Nv}}2-qH\right)
+ \ \le\ M_H\ \le\ (1-q)(m\wedge H)+qH.
+\end{equation}
+The lower inequality uses \(2B=m+H-\EE_P|X-H|\), Cauchy--Schwarz and \(V\le Nv\). For \(d=0\) the upper bound is trivial. This is a simple Cauchy bound. If \(m>0\) and \(2mH\le m^2+Nv\), replace the fitted-mean term before subtraction of \(qH\) by \(Hm^2/(m^2+Nv)\). Otherwise retain \eqref{eq:quick}. This gives the optimal two-moment bound for the nonnegative fitted variable~\cite[Section~2.1]{news}, followed by the same loss correction.
+
+Indeed for \(b=(m^2+Nv)/m\ge2H\),
+\(x\wedge H\ge H(2x/b-x^2/b^2)\) on \(x\ge0\), with equality at \(0,b\). In the other branch the two values \(H\pm\sqrt{(m-H)^2+Nv}\) are nonnegative and admit masses giving mean \(m\), with equality in Cauchy's inequality. This optimization ignores integer counts.
+
+\topic{A bound using integer counts}
+If \(d-k\) recorded deaths occur below the cap, extract mass \(1/N\) at each. Their sum is at least the positive part of the lower root from Lemma~\ref{lem:bridge}. Ignoring all censoring contributions gives
+\begin{equation}\label{eq:split}
+ \frac1N\min_{0\le k\le d}
+  \left\{kH+\pos{(d-k)m-\sqrt{Nv(d-k)(c+k)}}\right\}\le M_H .
+\end{equation}
+For a simple comparison use the same upper bound as in \eqref{eq:quick}. Both comparisons allow a separate analysis time in each group.
+
+\topic{Why a symmetric adjustment fails}
+A tempting stronger lower bound is \((1-q)B\). Take three subjects with a death at day 1, a loss at day 2 and a death at day 10, with \(\tau=H=10\). The fitted area is \(1+(2/3)9=7\). If the lost subject dies at day \(5/2\), the actual mean is \(13.5/3=4.5\), below \(14/3\). The observed contribution of the loss does not guarantee that multiplying the area by the fraction of deaths is conservative.
+
+The clipping index \(k\) in \eqref{eq:split} counts deaths at or beyond \(H\). In \eqref{eq:inf} it indexes an initial segment of all exits.

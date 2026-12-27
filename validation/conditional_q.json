@@ -1,0 +1,20 @@
+[
+  {
+    "row": 12,
+    "endpoint": "59.9803007368",
+    "attained": true,
+    "can_reach_day_60": false
+  },
+  {
+    "row": 32,
+    "endpoint": "53.7601775562",
+    "attained": true,
+    "can_reach_day_60": false
+  },
+  {
+    "row": 36,
+    "endpoint": "111.9439447328",
+    "attained": true,
+    "can_reach_day_60": true
+  }
+]

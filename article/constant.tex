@@ -1,0 +1,27 @@
+\subpage{Where the worst censoring pattern occurs}\label{sec:slide}
+
+\begingroup\renewcommand{\qedsymbol}{}\begin{proof}[Proof of Theorem~\ref{thm:factor}]
+The effective weights \(W_i\) decrease weakly from at most \(N\), dropping when censorings separate deaths. Products \(z_i(f)z_i(g)\) are nonnegative and nonincreasing. The upper bound follows from \eqref{eq:cov}. Weighted Chebyshev's inequality gives the lower comparison
+\begin{equation}\label{eq:R}
+ \frac{\Cov_P(f,g)}{v(f,g)}\ge
+ \frac{\sum_{i<a}\gamma_i W_i}{\sum_{i<a}\gamma_i}=
+ \frac{\prod_{i<a}Y_i/(Y_i-1)-1}{\sum_{i<a} 1/[Y_i(Y_i-1)]}
+ \ideq R(Y).
+\end{equation}
+Indeed, cross multiplication leaves the sum over \(i<j\) of \(\gamma_i\gamma_j\) times the product of the two coordinate differences. If \(f=g\) is the identity and a censoring separates informative risks, a compulsory positive time gap coincides with a strict drop in \(W\). This makes the comparison strict.
+
+\topic{Exchange one risk}
+For fixed \(a\) the risks form a subset of \(\{2,\ldots,N\}\) of size \(a-1\), and every such subset corresponds to an exit word of this class. For \(r=0\) the last letter is the death at risk 1. For \(r=1\) this letter is a loss. Fix all but one selected risk. For the fixed set \(A\) let \(P_A\) and \(G_A\) be the product and sum in \eqref{eq:R}, using 1 and 0 for the empty set. Adding \(y\) at \(t=1/(y-1)\) gives
+\begin{equation}\label{eq:single}
+ R(A\cup\{y\})=\frac{P_A(1+t)-1}{G_A+t^2/(1+t)} .
+\end{equation}
+If two unused risks straddle \(y\), one of them strictly improves this ratio. Indeed, subtract the smaller of the two replacement ratios times the denominator from the numerator. The resulting function of \(t\) is nonnegative at the two replacements and strictly concave, since \((t^2/(1+t))''=2/(1+t)^3>0\). It is positive at the interior point. The denominator is positive too. Consequently the unused risks at a minimum form a single consecutive interval, possibly empty. Reordering after an exchange is allowed because the objective depends only on the set.
+
+\topic{Choose the two edge lengths}
+Write \(k\) for the number of smallest risks chosen and \(a-1-k\) for the number of largest. Telescoping in \eqref{eq:R} gives
+\[
+ \frac{N}{R}=1+\frac{N(N-a)k}{(k+1)((N-1)k+a-1)} .
+\]
+For \(k\ge1\) the denominator minus \(2k(N+a-2)\) equals
+\((k-1)((N-1)k-(a-1))\ge0\). Thus \(k=1\) is optimal, uniquely as a risk set if \(a<N\). For \(a=N\) all positions are included. Since \(K_a\) increases with \(a\), the smallest possible \(a\ge2\) gives \eqref{eq:K}.
+\end{proof}\endgroup

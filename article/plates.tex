@@ -1,0 +1,27 @@
+\page{A masking check on lifespan records}\label{sec:plates}
+
+The \href{https://citpaging.org/portal/intervention/ALM_NP1_PG_RVL}{CITP automated file} has 8,846 unique records on 292 plates. On 12 plates, 15 rows have \texttt{Censor=1}, \texttt{Dead=0} and a reason indicating one loss. We treat each as \(T>C\) at its \texttt{DeathAge}. Banse et al.~\cite[p.~958]{banse} describe omitting censored animals in automated scoring. We count only archived rows within each \texttt{plate\_id}.
+
+We computed \((N,c,m,v)\) to the last exit and hid the dates. With dates known, the range has width \(\sum_{i\text{ lost}}(H-C_i)_+/N\). Its lower limit belongs exactly when no loss precedes \(H\).
+
+\begin{figure}[ht]\centering
+\includegraphics[width=\linewidth]{figs/plates.pdf}
+\caption{\textbf{What is lost by reporting only four numbers.}
+All 12 plates with explicit losses. Each row shows the moment interval in \eqref{eq:quick}, the sharp limits under \(\ms\) and the interval from the recorded dates. A single orange point means that the dates fix the target. Traces show endpoints regardless of inclusion.}
+\label{fig:plates}
+\end{figure}
+
+\begin{table}[ht]\tabformat
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrrrr@{}}
+\toprule
+\(H\) & Losses & Plates & Moment & Count & Sharp & Dates & Fixed\\
+\midrule
+\rows{widths}
+\bottomrule
+\end{tabular*}
+\caption{Mean interval width in days, with equal weight per plate.
+Count uses \eqref{eq:split}. Fixed counts means identified by the summary alone.}
+\label{tab:widths}
+\end{table}
+
+All 584 intervals contained the sets implied by the dates. A post hoc check found missing start and observation dates on 16 plates (495 rows) with age recorded. Dropping these plates leaves ten with losses. At 60 days the Count and Sharp widths then average 3.934 and 2.813 days, respectively.

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.log
+*.aux
+*.out
+.DS_Store
+/inputs/
+/local-build/
+/article/paper.pdf
+/.lake/

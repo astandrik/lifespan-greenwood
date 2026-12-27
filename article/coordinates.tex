@@ -1,0 +1,30 @@
+\page{A coordinate for each informative risk}\label{sec:word}
+
+An \emph{exit word} \(w\) lists the \(N\) exits in order, using \(\dd\) for a death and \(\cc\) for a censoring. Let \(r\) be 1 if the word ends in \(\cc\), and 0 otherwise. Define
+\[
+ a=d+r,\qquad e=N-a=c-r .
+\]
+The \(a\) main dates are the \(d\) death times in order, followed for \(r=1\) by \(\tau\). Denote these by \(x_1\le\cdots\le x_a\) and set \(x_0=0\). With \(r=0\), use \(\tau=x_a\). There is always at least one main date.
+
+For \(i<a\), let \(Y_i\) be the risk before the \(i\)-th single death and set
+\[
+ p_0=1,\quad p_i=p_{i-1}(1-1/Y_i),\quad
+ \gamma_i=\frac{1}{Y_i(Y_i-1)},\qquad G=\sum_{i<a}\gamma_i .
+\]
+Here and below sums over \(i<a\) start at 1. The risks are distinct and \(Y_i\ge a-i+1\). Consecutive deaths tied at time \(t\) may be split into single deaths. Their common squared tail area is multiplied by the telescoping sum \(1/(Y_t-d_t)-1/Y_t\) when \(d_t<Y_t\). At exhaustion the tail area is zero and we omit the singular last term.
+
+\begin{lemma}[Area coordinates]\label{lem:coords}
+For a fixed word the following conditions describe exactly the compatible main dates.
+\begin{align}
+ &m=z_0\ge z_1\ge\cdots\ge z_{a-1}\ge z_a=0,\qquad
+ v=\sum_{i<a}\gamma_i z_i^2 ,\label{eq:sphere}\\
+ &x_i=\sum_{j=0}^{i-1}\frac{z_j-z_{j+1}}{p_j},\qquad
+ z_j>z_{j+1}\quad(j\in I_w).\label{eq:recovery}
+\end{align}
+The set \(I_w\) consists exactly of the indices \(0\le j<d\) with a censoring after \(j\) deaths and before the next death.
+\end{lemma}
+\begin{proof}
+Set \(z_i=\int_{x_i}^\tau S(t)\,dt\) for \(i\ge1\). Since censoring leaves the survival level unchanged, each gap contributes \(p_j(x_{j+1}-x_j)\). A censoring before the next death needs a positive gap. Conversely, recover the dates by \eqref{eq:recovery} and put these censorings at the left edges of the gaps, including zero. Put terminal censorings at \(\tau\). This realizes the stated word, area and variance under either convention.
+\end{proof}
+
+\noindent In \(q_i=z_i^2\) the constraints are linear, some strict. If the word is feasible, replacing its strict inequalities by weak ones gives its closure. Mix any relaxed point with a feasible point in \(q\), then take square roots. Both summaries stay exact.

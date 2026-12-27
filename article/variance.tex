@@ -1,0 +1,35 @@
+\page{A sharp comparison with Greenwood variance}\label{sec:variance}
+
+The inverse problem uses \(V\le Nv\). We now ask for the best possible \emph{lower} factor using only the counts. The ratio varies with the order of losses. The bound minimizes over these orders.
+
+For a real-valued function \(f\) on the main dates define
+\[
+ z_i(f)=\sum_{j=i}^{a-1} p_j\big(f(x_{j+1})-f(x_j)\big),\qquad
+ v(f,g)=\sum_{i<a}\gamma_i z_i(f)z_i(g),\quad 1\le i<a .
+\]
+For the identity function these are the previous tail areas and \(v\). For two survival indicators of exceeding \(t\) and \(u\), \(0\le t\le u<\tau\), this is the product of the two fitted survival probabilities times \(\sum_{x_i\le t,i<a}\gamma_i\). At \(u=t\) this recovers the pointwise Greenwood formula.
+
+\begin{theorem}[Optimal factor from counts]\label{thm:factor}
+Assume \(N\ge2\), \(d\ge1\), and let \(a_0=\max(2,d)\). Define
+\begin{equation}\label{eq:K}
+ K_a=\frac{N}{1+N(N-a)/[2(N+a-2)]}.
+\end{equation}
+For any nondecreasing \(f,g\) with \(v(f,g)>0\),
+\[
+ K_{a_0}\le\frac{\Cov_P(f(X),g(X))}{v(f,g)}\le N.
+\]
+Both factors are sharp even for \(f(x)=g(x)=x\). In that case the lower inequality is strict for \(c>0,d\ge3\). For any fixed \(t>0\), some record attains the lower factor with \(f(x)=g(x)=\ind_{\{x>t\}}\). The constants optimize over all reports with the stated counts.
+\end{theorem}
+
+\topic{Covariance identity}
+For mass allocation only, set \(p_a=0\). Draw \(J\) with \(\Pr(J=i)=p_{i-1}-p_i\) and let \(X=x_J\). The indicators \(I_j=\ind_{\{J>j\}}\) have means \(p_j\) even within a tie. We have \(f(X)=f(x_1)+\sum_{j=1}^{a-1}(f(x_{j+1})-f(x_j))I_j\). For \(j\le k\), their covariance is \(p_k(1-p_j)\). Since \(1/p_i-1/p_{i-1}=W_i\gamma_i\) for \(i<a\), summation gives
+\begin{equation}\label{eq:cov}
+ \Cov_P(f(X),g(X))=\sum_{i<a}W_i\gamma_i z_i(f)z_i(g).
+\end{equation}
+For \(q_i=z_i(f)z_i(g)\), \(q_a=0\), and \(G_j=\sum_{i=1}^j\gamma_i\), summation by parts gives
+\[
+ \frac{\Cov_P(f,g)}{v(f,g)}
+ =\sum_{j=1}^{a-1}\frac{G_j(q_j-q_{j+1})}{v(f,g)}
+    \frac{1/p_j-1}{G_j}.
+\]
+The weights are nonnegative and sum to one. Zero-length gaps carry zero weight. The last factor is the pointwise effective size in Kaplan and Meier~\cite[eq.~(2j)]{KM} on each positive gap.

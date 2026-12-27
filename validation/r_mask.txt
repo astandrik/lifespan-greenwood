@@ -1,0 +1,9 @@
+PASS R 4.6.2, survival 3.8.12. Flags on 12 ALM plates, 89 held plates, 3143 complete rows. Recreated 178 known means and 202 report pairs.
+         mean      variance         known         first      complete 
+7.1054274e-15 8.8817842e-16 3.5527137e-15 0.0000000e+00 3.5527137e-15 
+      maximum 
+4.9937370e-09 
+PASS calendar sensitivity, 10 flagged plates with both dates
+       Count     Sharp
+30 2.8902691 2.4928969
+60 3.9336986 2.8131663

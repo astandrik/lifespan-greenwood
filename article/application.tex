@@ -1,0 +1,34 @@
+\page{Two hypothetical readings of a published table}\label{sec:worms}
+
+The inputs below are copied from rows 12, 16, 32 and 36 of \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC13894032.1/PHY2-14-e71265-s002.docx}{Supplementary Table 1} of Markovich et al.~\cite{worms}, counting repeated headers. We treat them as hypothetical reports with exact event dates, strict right censoring and \emph{assayed/total} equal to \(d/N\). Both printed means and SEMs vary by \(\pm0.0005\) day in closed intervals. Each group has a free stop.
+
+\textbf{Important limitation.} Sections 2.3--2.4 of the source describe two-day scoring, censoring for reasons including some deaths and a general convention of SEMs across replicates. A death assigned to a competing cause can violate \(T>C\). We could not establish the unit or formula of the reported errors for these rows. We make no claim that the intervals cover actual all-cause lifespans in those experiments.
+
+\begin{table}[ht]\tabformat
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}clrrrrrr@{}}
+\toprule
+Series & Row & \(N\) & \(c\) & Mean & SEM & Inf. & Sup.\\
+\midrule
+\rows{summaryrows}
+\bottomrule
+\end{tabular*}
+\caption{Reported inputs and sharp limits of \(M_{60}\) under the supported KM interpretation, in days. Limits are shown to four decimals.}
+\label{tab:inputs}
+\end{table}
+
+In the first scenario the SEM is the square root of \eqref{eq:inputs} and \eqref{eq:reg} holds. In the second it is a conventional sample error \(s\) on \(d\) uncensored observations. Use \(v'=(d-1)s^2/d\) for those observations and add \((0,cH]\) to their total if \(c>0\), then divide by \(N\). The missing dates are unrestricted.
+
+\begin{table}[ht]\tabformat
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}clrrcc@{}}
+\toprule
+Series & Model & Lower & Upper & Left in? & Right in?\\
+\midrule
+\rows{contrasts}
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Conditional differences in days.}
+Subtract the control mean from the \textit{pat-4} mean. Numbers are rounded outward to six decimals. Flags refer to the exact endpoints. The moment bound is an enclosure.}
+\label{tab:contrasts}
+\end{table}
+
+Only the four inputs are imposed. Medians, quartiles, plots, integer days and tests are omitted. In the first control, Theorem~\ref{thm:follow} gives an upper limit of 59.9804 days rounded up for \(Q\) across the whole reporting box. Even this conditional calculation cannot distinguish an early loss from an earlier stop. No treatment comparison is inferred.

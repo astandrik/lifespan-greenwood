@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite this version for the calculations. Cite the preprint separately for the mathematical results."
+type: software
+title: "Lifespan bounds from Kaplan–Meier and Greenwood summaries"
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/astandrik/lifespan-greenwood"
+license: MIT
+keywords:
+  - survival analysis
+  - Kaplan-Meier
+  - Greenwood variance
+  - partial identification
+  - restricted mean survival time
+  - right censoring
+  - lifespan
+  - Python
+  - Lean

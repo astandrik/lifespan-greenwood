@@ -1,0 +1,118 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[paperwidth=7.75in,paperheight=10.8in,textwidth=5.5in,top=.91in,bottom=.89in,headheight=16pt,headsep=14pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,graphicx,booktabs,xcolor,fancyhdr,microtype}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{173448}
+\definecolor{sea}{HTML}{006D6C}
+\definecolor{slate}{HTML}{486377}
+\hypersetup{colorlinks=true,linkcolor=sea,urlcolor=sea,citecolor=sea,
+  pdftitle={What can a Kaplan-Meier summary tell us about lifespan?},
+  pdfauthor={Anton Standrik},
+  pdfsubject={Sharp finite-cohort bounds from an area, a Greenwood standard error and event counts}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{slate}Lifespan from Kaplan--Meier summaries}
+\fancyhead[R]{\small\sffamily\color{slate}Preprint v1}
+\fancyfoot[C]{\small\sffamily\color{slate}\thepage}
+\renewcommand{\headrulewidth}{.36pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\topic}[1]{\par\medskip\noindent{\sffamily\bfseries\color{sea}#1}\par\nobreak\smallskip\noindent\ignorespaces}
+\newcommand{\page}[1]{\clearpage\section{#1}}
+\newcommand{\subpage}[1]{\clearpage\subsection{#1}}
+\newcommand{\dd}{\mathrm D}
+\newcommand{\cc}{\mathrm C}
+\newcommand{\pos}[1]{\left[#1\right]_+}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\EE}{\operatorname{E}}
+\newcommand{\calI}{\mathcal I}
+\newcommand{\calB}{\mathcal B}
+\newcommand{\pack}{\operatorname{pack}}
+\newcommand{\pd}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\tabformat}{\centering\small\renewcommand{\arraystretch}{1.15}}
+\newcommand{\ms}{\mathrm S}
+\newcommand{\mx}{\mathrm E}
+\newcommand{\core}{\mathbf{1}}
+\newcommand{\ideq}{\mathrel{\mathop:}=}
+\renewenvironment{abstract}{\topic{Abstract}}{\par}
+\linespread{1.095}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\intextsep}{8pt}
+\setlength{\textfloatsep}{9pt}
+\setlength{\abovecaptionskip}{5pt}
+\setlength{\emergencystretch}{1.6em}
+\clubpenalty=9000 \widowpenalty=9000
+\raggedbottom
+\makeatletter
+\newcommand{\rows}[1]{\@@input tables/#1.tex }
+\makeatother
+\begin{document}
+\thispagestyle{empty}
+\noindent{\small\bfseries\sffamily\color{sea}SURVIVAL ANALYSIS\hfill PREPRINT v1 \quad 27 DEC 2026}
+\par\vspace{1.35em}
+{\raggedright\color{ink}\sffamily\bfseries\fontsize{21.6}{25.1}\selectfont
+\noindent What can a Kaplan--Meier summary\\tell us about lifespan?\par}
+\vspace{.62em}
+{\raggedright\color{slate}\sffamily\large\noindent
+Sharp finite-cohort bounds from an area, its Greenwood\\standard error and event counts\par}
+\vspace{1.15em}
+\noindent\textbf{Anton Standrik}\quad
+{\small\href{https://orcid.org/0009-0004-3091-4951}{ORCID 0009-0004-3091-4951}}
+\begin{abstract}
+How much can a table of lifespan summaries tell us about the original subjects? We study their average time lived up to a chosen age. The inputs are the cohort size, the number of right censorings, a Kaplan--Meier area to an unknown stop covering all recorded deaths, and its uncorrected Greenwood standard error.
+
+We characterize the entire interval of compatible means and decide whether each endpoint belongs. Two equal-weight moment problems give the upper bound. For the lower bound we pool tail areas within each possible order of exits. Two or more losses force an open lower endpoint. With rounded inputs the extreme report can lie between corners. We also determine the two smallest per-order limits of a variance ratio and the latest possible time through which the curve can be integrated without a loss.
+
+We checked 292 archived nematode plates. On the 12 with explicit losses, at a 60-day cap the mean interval width was 2.845 days versus 3.926 for an integer-count comparison. In a separate file we hid one known event per complete plate on 89 plates. At 30 and 60 days all 178 recorded means were included. Plates received equal weight. These are finite-cohort calculations without population confidence or treatment-effect claims.
+\end{abstract}
+
+\topic{A three-subject example}
+Two recorded deaths, one loss, an area of \(5/4\) days and a squared standard error of \(1/6\) days$^2$ allow precisely
+\(\boldsymbol{(3/4,\,11/6]}\) days for the average lived up to day 3.
+The left endpoint fails because the lost subject must live strictly beyond the censoring date. Section~\ref{sec:example} gives the three orders and the witnesses.
+
+\vfill
+\noindent{\footnotesize\sffamily\color{slate}Prepared with substantial AI assistance. Checks and disclosure on pp.~\pageref{sec:verify}--\pageref{sec:scope}.}
+\input{question}
+\input{related}
+\input{coordinates}
+\input{upper}
+\input{packing}
+\input{lower}
+\input{pool}
+\input{runs}
+\input{link}
+\input{endpoints}
+\input{examples}
+\input{different}
+\input{rounding}
+\input{box}
+\input{graph}
+\input{variance}
+\input{constant}
+\input{sharp}
+\input{conditional}
+\input{plateau}
+\input{second}
+\input{observed}
+\input{horizon}
+\input{baseline}
+\begingroup\linespread{1.015}\selectfont\input{plates}\endgroup
+\input{masked}
+\input{newfigure}
+\input{verify}
+\appendix
+\input{shorttest}
+\input{application}
+\input{references}
+\end{document}

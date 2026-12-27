@@ -1,0 +1,17 @@
+\subpage{Attaining or approaching the factor}\label{sec:sharp}
+
+\topic{Equality and strictness}
+Take the \(a_0-2\) largest risks and the single risk 2. When \(d\ge2\), the word is \(\dd^{d-2}\cc^c\dd\dd\). For \(d=1\) it is \(\cc^{c-1}\dd\cc\). Hold \(m>0\) fixed and set all \(z_i\), \(1\le i<a_0\), to a common value in \((0,m)\). This gives the ratio \(R(Y)\) in the closure. If \(c>0,d\ge3\), the loss block requires a strict gap before the risk-2 death. Approximate the constant vector by strictly decreasing positive vectors below \(m\). The ratio converges to \(K_{a_0}\), and the strict comparison in \eqref{eq:R} prevents equality. In the remaining cases no internal gap is required for the minimizing risks and equality is possible.
+
+For any \(t>0\), choose \(0<x_1<\cdots<x_{a_0-1}<t<x_{a_0}\). The indicator tails then coincide, realizing \(K_{a_0}\). At \(t=0\), all deaths at zero precede any losses. Thus every contributing \(W_i=N\) and the ratio, when defined, equals \(N\). To attain \(N\), take all informative deaths before any censoring and choose positive variance. This finishes the proof. \hfill\(\square\)
+
+\begin{figure}[ht]\centering
+\includegraphics[width=\linewidth]{figs/factor.pdf}
+\caption{\textbf{Whole orders constrain the variance ratio more than single jumps.} Exact factors for \(N=75\) and \(0\le c\le74\). The lower curve uses \(2N/(c+2)\), which holds at every informative jump. Both curves depend only on counts.}
+\label{fig:factor}
+\end{figure}
+
+To obtain the per-jump bound in Figure~\ref{fig:factor}, each prior death has removed at least \(1/N\) of probability. Thus \(Np_{i-1}\le Y_i+c\). Since \(Y_i\ge2\), \(W_i\ge2N/(c+2)\). For example, take \(N=6\), \(c=2\). The per-jump factor is 3. The optimal factor \(24/7\) comes from risks \(6,5,2\), and is strict for the area. When \(d=1\) the per-jump inequality is loose, since \(W_1=Y_1\ge2\).
+
+\topic{Why monotonicity matters}
+Take \(\dd\cc\dd\dd\) with deaths at \(0,1,2\) and loss at zero. For \(f\) with values \((0,-1,1)\) one has \(z_1(f)=0\), \(z_2(f)=3/4\). The ratio for this signed contrast is \(8/3<20/7=K_3\). A matrix inequality for arbitrary contrasts would fail.

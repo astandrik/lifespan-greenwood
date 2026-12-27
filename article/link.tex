@@ -1,0 +1,26 @@
+\page{Why no intermediate means are missing}\label{sec:link}
+
+Let \(V=\Var_P X\). Each main date carries at least \(1/N\) of the fitted probability, counting multiplicities. Indeed \(p_{i-1}/Y_i\) is unchanged by a death among the remaining individuals and can only increase at censorings. Any surviving last atom contains at least one such share. Splitting each death from the remaining tail gives
+\begin{equation}\label{eq:V}
+ V=\sum_{i<a} W_i\gamma_i z_i^2,\qquad W_i=Y_i/p_{i-1}\le N .
+\end{equation}
+To see this, the removed mass is \(p_{i-1}/Y_i\), the remaining mass is \(p_i\), and their mean separation is \(z_i/p_i\). The between-group contribution is their product times the squared separation divided by \(p_{i-1}\). In particular \(V\le Nv\).
+
+\begin{lemma}[A common reference total]\label{lem:bridge}
+For \(p\) equally weighted dates with mean \(m\) and centered square sum \(p^2v\), the minimum capped total is
+\begin{equation}\label{eq:complete}
+ F_p^-=\min_{0\le k\le p}\left\{ kH+
+       \pos{(p-k)m-\sqrt{vp k(p-k)}}\right\},
+\end{equation}
+with integer \(k\). It is nondecreasing in the feasible size \(p\). The largest completion \(U_{\rm rec}\) of every observed record satisfies
+\[
+ U_{\rm rec}\ \ge\ F_N^-\ \ge\ F_a^-
+\]
+for every feasible compressed class, even one from a different word.
+\end{lemma}
+\begin{proof}
+For \(j=p-k\), splitting the two sets of sizes \(j,k\) gives
+\((\sum_{i\le j}x_i-jm)^2\le vpjk\). A nonnegative lower root is attained by two constant groups with the required moments. If it is negative, put \(j\) zeros first. The required square sum lies between \((pm)^2/k\) and \((pm)^2\), hence is attained on the remaining \(k\) entries by interpolation. The cases \(jk=0\) are direct. Minimize the cut identity from Section~\ref{sec:lower}. For each fixed \(k\) the extra term is \(j[m-\sqrt{vk(1+k/j)}]_+\) for \(j>0\), increasing weakly with \(j\). The new all-capped cut cannot lower the minimum.
+
+Finally, take the \(j\) observed deaths strictly before \(H\), of total \(D\). Extract mass \(1/N\) at each from \(P\). Between-group variance gives \((D-jm)^2\le j(N-j)V\le vNj(N-j)\). Thus \(U_{\rm rec}=D+(N-j)H\ge F_N^-\). Feasibility of the complete sizes follows from \eqref{eq:classes} and monotonicity of \((p-1)/p\).
+\end{proof}

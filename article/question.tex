@@ -1,0 +1,23 @@
+\page{Which mean can be recovered?}\label{sec:model}
+
+Consider a lifespan study that follows all \(N=d+c\ge1\) subjects from the same origin. It reports \(d\) deaths and \(c\) right censorings. The true lifetime \(T_i\) is observed at a death. At a censoring time \(C_i\) we know only \(T_i>C_i\). All times are finite nonnegative real numbers. Deaths at time zero are allowed. Deaths precede censorings at a tie. For a chosen horizon \(H>0\) our target is
+\begin{equation}\label{eq:target}
+ Z=\sum_{i=1}^N (T_i\wedge H),\qquad M_H=Z/N .
+\end{equation}
+Here \(x\wedge y=\min(x,y)\). We work in units of the \emph{sum} \(Z\) until converting back to days per subject.
+
+\topic{What the report contains}
+Write \(S\) for the right-continuous Kaplan--Meier (KM) curve. The risk set just before a death time \(t\) has size \(Y_t\), and \(d_t\) subjects die there. The report gives \(N,c\) and exact values \(m,v=s^2\) with
+\begin{equation}\label{eq:inputs}
+ m=\int_0^\tau S(u)\,du,\qquad
+ v=\sum_{\substack{t<\tau\\0<d_t<Y_t}}
+ \frac{d_t}{Y_t(Y_t-d_t)}
+ \left(\int_t^\tau S(u)\,du\right)^2 .
+\end{equation}
+The unreported \(\tau\ge0\) covers all recorded deaths. We use no finite-sample correction. A terminal drop to zero contributes zero. Let \(P\) be the probability law defined by the KM drops before \(\tau\), with all remaining mass placed at \(\tau\). Thus \(\EE_P X=m\) for the coordinate \(X\).
+
+\topic{Two conventions}
+Under the \emph{supported} convention \(\ms\), positive residual survival requires at least one observed exit at or after \(\tau\). Under \(\mx\), a positive last step may continue beyond the final observation. In both conventions a censoring beyond \(\tau\) may be brought back to \(\tau\) because no recorded death lies later, and every original completion remains possible. When survival is zero, we can end the area at the last death. Thus in \(\ms\) we can take \(\tau\) equal to the final exit. We use \(\ms\) unless explicitly stated.
+
+\topic{The distinction that matters}
+The fitted mean \(m\) uses redistributed mass. The target \(M_H\) gives every original subject weight \(1/N\). Even \(H=\tau\) does not in general make the two equal. The set \(\calI\) consists of all possible \(Z\) over histories and completions consistent with \eqref{eq:inputs}. We allow any dependence between loss and death. Each candidate total requires one common record and one completion of that record. Extremizers can change with \(H\). A known stop, delayed entry, interval scoring or a stop shared across groups changes the constraints.

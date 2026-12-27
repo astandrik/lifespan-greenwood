@@ -1,0 +1,29 @@
+\page{The lower endpoint depends on exit order}\label{sec:lower}
+
+Fix a feasible word. To approach the infimum, place each censoring just after the preceding deaths at their time, or at zero before the first death. For terminal censorings use the last death time, or zero if there is no death. In convention \(\ms\) keep one terminal censoring at \(\tau\) whenever \(r=1\). True times at losses below \(H\) can approach their censoring dates from above. These choices yield the infimum of the loss contributions for fixed main dates.
+
+Let \(t_1\le\cdots\le t_N\) be these exit dates and let \(J_j\) count the exits already placed before the gap \(x_{j+1}-x_j\). Count by position even if the gap vanishes. For \(j<d\), \(J_j\) is the number of letters strictly before death \(j+1\). If \(r=1\), take \(J_d=N-1\) under \(\ms\) and \(J_d=N\) under \(\mx\). For \(0\le k\le N\) put
+\[
+ b_j=\frac{(k-J_j)_+}{p_j}\quad (0\le j<a),\qquad h_i=b_{i-1}-b_i\quad(1\le i<a).
+\]
+The \(b_j\) decrease weakly. Across a death the count before the next gap increases by at least one, and \(k-J_{i-1}\le Y_i\), whereas survival is multiplied by \((Y_i-1)/Y_i\).
+
+\begin{theorem}[Lower endpoint]\label{thm:lower}
+For either convention the infimum of the total is
+\begin{equation}\label{eq:inf}
+ L=\min_{w,k}\left\{(N-k)H+b_0m-
+ \max_{\substack{m\ge z_1\ge\cdots\ge z_{a-1}\ge0\\
+                 \sum_{i<a}\gamma_i z_i^2=v}}
+ \sum_{i<a} h_i z_i\right\}.
+\end{equation}
+Only feasible words enter. Each inner maximum takes linear time in \(a\) given its coefficients.
+\end{theorem}
+\begin{proof}
+For sorted exits,
+\[
+ \sum (t_i\wedge H)=\min_k\left((N-k)H+\sum_{i=1}^k t_i\right).
+\]
+Exactly \((k-J_j)_+\) of the first \(k\) terms contain gap \(j\). The gap formula gives \(\sum_{i=1}^k t_i=\sum_{j<a}b_j(z_j-z_{j+1})=b_0m-\sum_{i<a}h_i z_i\), starting the first sum at \(j=0\). The two finite minima commute with the infimum. Density in Lemma~\ref{lem:coords} justifies dropping the strict gaps for this value. The next page supplies the inner algorithm.
+\end{proof}
+
+\noindent In particular, the last censoring can cost \((\tau\wedge H)-(x_d\wedge H)\) more in \(\ms\) than in \(\mx\) for the same dates. This difference can change the endpoint.

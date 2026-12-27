@@ -1,0 +1,30 @@
+\subpage{The latest possible time without a loss}\label{sec:first}
+
+If a report is known to stop at the last recorded exit, \(Q\) is the first censoring date. For a general report it also depends on the stop. The distinction matters if an observation extends beyond \(\tau\).
+
+\begin{theorem}[Sharp upper limit for \(Q\)]\label{thm:follow}
+Suppose \(1\le c<N\) and the report is compatible. Write \(A_k=1/k-1/N\) and \(B_k=(k-c)/(k-c+1)\). Under either stop convention, even if the stop is required to equal the last exit,
+\begin{equation}\label{eq:first}
+ \sup Q=
+ \begin{cases}
+ m+\sqrt{Ndv/c}, & v\le A_c m^2,\\[3pt]
+ \displaystyle\max_{k\in\{c+1,\ldots,N\}}\ \frac{N}{k}
+       \left(m-\sqrt{\frac{v-A_km^2}{B_k}}\right),& v>A_c m^2.
+ \end{cases}
+\end{equation}
+The first branch is attained. The second is strictly limiting. In a compatible closed box use \(m=m_+\) and \(v=\min(v_+,\max(v_-,A_c m_+^2))\), including for the attainment test.
+\end{theorem}
+
+\begin{proof}
+Suppose \(Q\ge H>m\). Before \(H\) there are no losses. At least \(c/N\) of the fitted mass lies at or beyond \(H\). Splitting off that much mass gives \(Nv\ge V\ge c(H-m)^2/d\). This proves the first bound, which also holds for \(H\le m\). Put all \(d\) deaths at \(m-\sqrt{Ncv/d}\) and all \(c\) losses at \(m+\sqrt{Ndv/c}=\tau\). The earlier date is nonnegative exactly on the first branch. Substitution verifies the two moments.
+
+Now \(v>A_cm^2\), so \(c>1\). Take any \(0<H\le Q\). In \eqref{eq:prefixvar} write \(M=H+m'\), \(S=\sum x_i=Nm-kM\). Expanding gives
+\[
+ N^2v=N^2 A_km^2-\frac{Nm}{k}S-\sum_i x_i(M-x_i)+k^2v'.
+\]
+Both subtracted terms are nonnegative. Thus \(v'>0\), forcing \(k>c\) and \(m'>0\) in the original record. By \eqref{eq:classes}, \(v'<B_k(m')^2\), so \(v<A_km^2+B_k(m-kH/N)^2\), where \(m>kH/N\). Solving gives the strict upper limit. Its \(k=N\) term is positive by compatibility.
+
+Conversely, take a maximizing \(k\) and any positive \(H\) below that bound. Use \(N-k\) deaths at zero. At \(H\) restart with \(m'=Nm/k-H\) and \(v'=(N/k)^2(v-A_km^2)\). Then \(0<v'<B_k(m')^2\). A supported suffix with its stop at its last exit exists by \eqref{eq:classes}. We can put \(c-1\) losses at the restart, giving \(Q=H\).
+
+For fixed \(v\) the bound increases with \(m\), jumping from at most \(Nm/(c+1)\) to \(Nm/c\) at the transition to the first branch. For fixed \(m\) the first branch increases with \(v\) and the second decreases. The clipped variance lies in the compatible part of the box since \((m_+,v_-)\) is compatible and \(A_c\) is below the ceiling coefficient for \(c>1\). If every admissible variance is on the high branch no record attains the supremum. Otherwise the selected pair attains it.
+\end{proof}

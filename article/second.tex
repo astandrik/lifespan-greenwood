@@ -1,0 +1,24 @@
+\subpage{Proof of the first jump}\label{sec:secondproof}
+\begin{proof}[Proof of Theorem~\ref{thm:next}]
+First restrict to words ending in a death. Among sets other than \(Y_0\), a minimizer either has consecutive unused risks or differs from \(Y_0\) by a single exchange. Indeed, if there are two holes on opposite sides of a selected risk, the strict improvement in \eqref{eq:single} must give \(Y_0\).
+
+Among sets with consecutive unused risks, the best remaining one is \(B=T\cup\{2,3\}\). To see this, \(k=0\) gives \(R=N\), \(k=1\) gives \(Y_0\), and for \(k\ge2\) the denominator in the expression for \(N/R-1\) on p.~\pageref{sec:slide}, divided by \(k\), increases strictly. Its variable part is \((N-1)k+(d-1)/k\).
+
+\topic{Which exchanges can compete?}
+The new risk must be in \(\{3,\ldots,u\}\). When \(u=3\) there is only one hole, so the consecutive case suffices and \(B=Y_1\). For \(u>3\), removing a member of \(T\) leaves \(u+1\) selected between the removed member and an unused smaller risk. An improving replacement of \(u+1\) would still retain the new risk, contradicting minimality outside \(Y_0\).
+If the removed risk is 2 or \(u+1\), it suffices to try the new risk 3 or \(u\), by \eqref{eq:single}. Besides \(B,Y_1\) and the \(k=0\) set, this leaves \(C=T\cup\{3,u+1\}\).
+
+\topic{The comparisons}
+For distinct \(s<t\) outside \(A\), the sign of \(R(A\cup\{t\})-R(A\cup\{s\})\) is the sign of
+\[
+ D_A(s,t)=1+(P_A-1)(s+t)-P_A G_A st
+\]
+by clearing the two denominators in \eqref{eq:single}. Using \(P_T=N/(u+1)\), \(G_T=1/(u+1)-1/N\), direct substitution gives
+\begin{align*}
+ D_{T\cup\{3\}}(2,u+1)&=N-u+1>0,\\
+ D_{T\cup\{2\}}(3,u)&=-(u-2)\bigg(2+\frac{(u+3)(N-u-1)}{(u+1)^2}\bigg)<0 .
+\end{align*}
+Thus \(R(C)>R(B)>R(Y_1)\) if \(u>3\). The best order ending in a loss has risk set \(Y_1\cup\{u+1\}\) by Section~\ref{sec:slide}. Adding \(y=u+1\) forms a weighted average of \(R(Y_1)\) and \(yP_{Y_1}>R(Y_1)\), since \(G_{Y_1}\ge1/2\).
+
+Finally the two sums of \(\gamma_i\) are \(G_0^\circ,G_1^\circ\). Both sets include 2, so a loss precedes a formal death. At saturation the required gap vanishes. Below saturation each word is feasible for positive variance. Applying Section~\ref{sec:fixed} proves \eqref{eq:plateau}. The risks in \(Y_1\) are consecutive only for \(T=\varnothing,\ u=3\).
+\end{proof}
