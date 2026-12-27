@@ -2,7 +2,7 @@
 
 Software for Anton Standrik, *What can a Kaplan–Meier summary tell us about lifespan?*
 
-[Manuscript source](article/paper.tex) · [Reproduction](REPRODUCE.md) · [Data sources](DATA.md) · [Authorship and AI disclosure](NOTICE.md)
+[Preprint](https://www.alphaxiv.org/abs/2612.lifespan-greenwood) · [Article DOI](https://doi.org/10.83249/eqyb-4968) · [Software DOI](https://doi.org/10.5281/zenodo.25676749) · [Data sources](DATA.md) · [Authorship and AI disclosure](NOTICE.md)
 
 A Kaplan–Meier area and its uncorrected Greenwood standard error constrain the dates that could have produced a report. Given those two numbers, the cohort size and the number of losses, this calculator returns the complete range of feasible mean lifetimes up to a chosen horizon. It reports whether each endpoint belongs. Closed reporting intervals, last-step support and extrapolation are handled explicitly.
 

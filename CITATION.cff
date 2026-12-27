@@ -20,3 +20,14 @@ keywords:
   - lifespan
   - Python
   - Lean
+doi: "10.5281/zenodo.25676749"
+references:
+  - type: article
+    title: "What can a Kaplan–Meier summary tell us about lifespan?"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    year: 2026
+    doi: "10.83249/eqyb-4968"
+    url: "https://www.alphaxiv.org/abs/2612.lifespan-greenwood"
